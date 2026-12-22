@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "ToDo (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "ToDo (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
