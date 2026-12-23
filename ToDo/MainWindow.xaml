@@ -38,6 +38,7 @@
             SelectionChanged="NavView_SelectionChanged">
             <NavigationView.MenuItems>
                 <NavigationViewItem
+                    x:Name="HomeItem"
                     Content="Home"
                     IsSelected="True"
                     Tag="home">
@@ -45,13 +46,16 @@
                         <FontIcon Glyph="&#xE80F;" />
                     </NavigationViewItem.Icon>
                 </NavigationViewItem>
-                <NavigationViewItem Content="About" Tag="about">
+                <NavigationViewItem
+                    x:Name="AboutItem"
+                    Content="About"
+                    Tag="about">
                     <NavigationViewItem.Icon>
                         <FontIcon Glyph="&#xEA3A;" />
                     </NavigationViewItem.Icon>
                 </NavigationViewItem>
             </NavigationView.MenuItems>
-            <Frame x:Name="NavFrame" />
+            <Frame x:Name="NavFrame" Navigated="NavFrame_Navigated"/>
         </NavigationView>
     </Grid>
 </Window>
