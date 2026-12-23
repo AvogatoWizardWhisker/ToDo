@@ -60,4 +60,7 @@ jobs:
 
       - name: Run tests
         run: dotnet test --project ToDo.Core.Tests/ToDo.Core.Tests.csproj -c Release
+
+      - name: Publish with Native AOT
+        run: dotnet publish ToDo/ToDo.csproj -c Release -r win-x64 -p:Platform=x64
     
